@@ -1,5 +1,6 @@
 package com.skillbridge.service;
 
+import com.skillbridge.Enums.ProficiencyLevel;
 import com.skillbridge.TestFixtures;
 import com.skillbridge.model.Candidate;
 import com.skillbridge.model.CandidateSkill;
@@ -35,7 +36,7 @@ class CandidateSkillServiceTest {
     void saveCandidateSkillValidatesRelationshipsAndPreventsDuplicates() {
         Candidate candidate = TestFixtures.candidate(1L);
         Skill skill = TestFixtures.skill(2L);
-        CandidateSkill association = new CandidateSkill(null, candidate, skill, "Advanced",
+        CandidateSkill association = new CandidateSkill(null, candidate, skill, ProficiencyLevel.ADVANCED,
                 BigDecimal.valueOf(3));
         Candidate existingCandidate = TestFixtures.candidate(1L);
         Skill existingSkill = TestFixtures.skill(2L);
@@ -60,7 +61,7 @@ class CandidateSkillServiceTest {
     void saveCandidateSkillRejectsNullRelationshipAndIds() {
         CandidateSkill noRelations = new CandidateSkill();
         CandidateSkill noCandidateId = new CandidateSkill(null, TestFixtures.candidate(null),
-                TestFixtures.skill(2L), "Intermediate", null);
+                TestFixtures.skill(2L), ProficiencyLevel.INTERMEDIATE, null);
 
         assertEquals("Candidate or Skill cannot be null",
                 assertThrows(RuntimeException.class,
@@ -74,7 +75,7 @@ class CandidateSkillServiceTest {
     @Test
     void saveCandidateSkillRejectsMissingCandidateOrSkill() {
         CandidateSkill association = new CandidateSkill(null, TestFixtures.candidate(1L),
-                TestFixtures.skill(2L), "Intermediate", null);
+                TestFixtures.skill(2L), ProficiencyLevel.INTERMEDIATE, null);
         when(candidateRepository.findById(1L)).thenReturn(Optional.empty());
 
         assertEquals("Candidate not found with id: 1",
@@ -111,13 +112,13 @@ class CandidateSkillServiceTest {
 
     @Test
     void updateCandidateSkillChangesProficiencyAndExperience() {
-        CandidateSkill existing = new CandidateSkill(null, null, null, "Beginner", BigDecimal.ONE);
-        CandidateSkill update = new CandidateSkill(null, null, null, "Expert", BigDecimal.TEN);
+        CandidateSkill existing = new CandidateSkill(null, null, null, ProficiencyLevel.BEGINNER, BigDecimal.ONE);
+        CandidateSkill update = new CandidateSkill(null, null, null, ProficiencyLevel.ADVANCED, BigDecimal.TEN);
         when(candidateSkillRepository.findById(1L)).thenReturn(Optional.of(existing));
         when(candidateSkillRepository.save(existing)).thenReturn(existing);
 
         assertSame(existing, candidateSkillService.updateCandidateSkill(1L, update));
-        assertEquals("Expert", existing.getProficiencyLevel());
+        assertEquals(ProficiencyLevel.ADVANCED, existing.getProficiencyLevel());
         assertEquals(BigDecimal.TEN, existing.getYearsOfExperience());
         verify(candidateSkillRepository).save(existing);
     }

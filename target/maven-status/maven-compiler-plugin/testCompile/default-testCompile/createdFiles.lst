@@ -1,0 +1,17 @@
+com\skillbridge\service\HomeServiceTest.class
+com\skillbridge\controller\MatchResultControllerTest.class
+com\skillbridge\controller\CandidateSkillControllerTest.class
+com\skillbridge\service\CandidateServiceTest.class
+com\skillbridge\SkillbridgeApplicationTests.class
+com\skillbridge\TestFixtures.class
+com\skillbridge\controller\CandidateControllerTest.class
+com\skillbridge\service\CompanyServiceTest.class
+com\skillbridge\controller\ApplicationControllerTest.class
+com\skillbridge\controller\HomeControllerTest.class
+com\skillbridge\controller\JobControllerTest.class
+com\skillbridge\controller\MatchSkillDetailControllerTest.class
+com\skillbridge\service\ApplicationServiceTest.class
+com\skillbridge\service\MatchResultServiceTest.class
+com\skillbridge\service\MatchSkillDetailServiceTest.class
+com\skillbridge\service\CandidateSkillServiceTest.class
+com\skillbridge\service\JobServiceTest.class

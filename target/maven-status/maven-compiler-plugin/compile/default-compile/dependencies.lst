@@ -21,9 +21,7 @@ classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\hibernate\orm\hibernate-cor
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar	28607:1779970148530
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-orm\7.1.0\spring-orm-7.1.0.jar	232342:1796725676287
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\data\spring-data-jpa\4.2.0\spring-data-jpa-4.2.0.jar	2213799:1796725734303
-classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-aop\7.1.0\spring-aop-7.1.0.jar	429580:1796725727318
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-tx\7.1.0\spring-tx-7.1.0.jar	293071:1796725694682
-classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-beans\7.1.0\spring-beans-7.1.0.jar	951681:1796725703283
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar	326307:1779970067550
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-aspects\7.1.0\spring-aspects-7.1.0.jar	49484:1796725704013
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\aspectj\aspectjweaver\1.9.27\aspectjweaver-1.9.27.jar	2216637:1796725729092
@@ -42,7 +40,6 @@ classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.2.0\spring-boot-starter-jackson-4.2.0.jar	4739:1796725670809
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-jackson\4.2.0\spring-boot-jackson-4.2.0.jar	82508:1796725672315
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\tools\jackson\core\jackson-databind\3.1.8\jackson-databind-3.1.8.jar	1958993:1796725714741
-classpath:C:\Users\CHANDU JAKKULA\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar	82104:1779727153770
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\tools\jackson\core\jackson-core\3.1.8\jackson-core-3.1.8.jar	606159:1796725724313
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.2.0\spring-boot-starter-tomcat-4.2.0.jar	4763:1796725724443
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.2.0\spring-boot-starter-tomcat-runtime-4.2.0.jar	4743:1796725671015
@@ -65,4 +62,14 @@ classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-core\7.1.0\spring-core-7.1.0.jar	2076285:1796725697845
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\commons-logging\commons-logging\1.4.0\commons-logging-1.4.0.jar	75828:1796725721033
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar	3064:1790519460732
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar	140285:1783039872524
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar	82104:1779727153770
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-starter-security\4.2.0\spring-boot-starter-security-4.2.0.jar	4740:1795110960000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-security\4.2.0\spring-boot-security-4.2.0.jar	102943:1795110951000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\security\spring-security-config\7.2.0\spring-security-config-7.2.0.jar	2188308:1795101732000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\security\spring-security-core\7.2.0\spring-security-core-7.2.0.jar	642926:1795101732000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\security\spring-security-crypto\7.2.0\spring-security-crypto-7.2.0.jar	118834:1795101731000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\security\spring-security-web\7.2.0\spring-security-web-7.2.0.jar	941847:1795101733000
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-aop\7.1.0\spring-aop-7.1.0.jar	429580:1796725727318
+classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\spring-beans\7.1.0\spring-beans-7.1.0.jar	951681:1796725703283
 classpath:C:\Users\CHANDU JAKKULA\.m2\repository\org\springframework\boot\spring-boot-web-server\4.2.0\spring-boot-web-server-4.2.0.jar	185845:1796725674921
