@@ -8,6 +8,7 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -21,6 +22,7 @@ public class CandidateController {
     }
 
     @PostMapping("api/candidates")
+    @PreAuthorize("hasRole('CANDIDATE')")
     public ResponseEntity<Candidate> addCandidate(@RequestBody Candidate candidate) {
         Candidate savedCandidate = candidateService.addCandidate(candidate);
         return ResponseEntity.status(HttpStatus.CREATED).body(savedCandidate);
@@ -37,12 +39,14 @@ public class CandidateController {
         return candidateService.findCandidateById(id);
     }
 
+    @PreAuthorize("hasAnyRole('CANDIDATE','ADMIN')")
     @PutMapping("api/candidates/{id}")
     public ResponseEntity<Candidate> updateCandidate(@PathVariable int id, @RequestBody Candidate candidate) {
 
         return ResponseEntity.status(HttpStatus.OK).body(candidateService.updateCandidate(id, candidate));
     }
 
+    @PreAuthorize("hasAnyRole('CANDIDATE','ADMIN')")
     @DeleteMapping("api/candidates/{id}")
     public ResponseEntity<Void> deleteCandidate(@PathVariable int id) {
         candidateService.deleteCandidate(id);
